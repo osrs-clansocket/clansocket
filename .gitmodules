@@ -4,6 +4,9 @@
 [submodule "clansocket.watchdog"]
 	path = clansocket.watchdog
 	url = https://github.com/osrs-clansocket/clansocket.watchdog.git
+[submodule "clansocket.discord"]
+	path = clansocket.discord
+	url = https://github.com/osrs-clansocket/clansocket.discord.git
 [submodule "clansocket.deploy"]
 	path = clansocket.deploy
 	url = https://github.com/osrs-clansocket/clansocket.deploy.git

@@ -10,6 +10,7 @@ git clone --recurse-submodules https://github.com/osrs-clansocket/clansocket
 |---|---|
 | `clansocket.relay` | the server and the website |
 | `clansocket.watchdog` | the program that records the relay's uptime |
+| `clansocket.discord` | the command line that manages the Discord server |
 | `clansocket.deploy` | the templates for a server |
 | `clansocket.brand` | the logo, the badge and the icon |
 | `clansocket-plugin` | the RuneLite plugin |
