@@ -26,7 +26,7 @@ git submodule update --init --recursive
 
 ## Contribute
 
-Open an issue or a pull request in the repository the change belongs to.
+Open an issue or a pull request in the repository the change belongs to. Its CONTRIBUTING.md names the steps. [SECURITY.md](SECURITY.md) says how to report a weakness in private.
 
 ## Licence
 
