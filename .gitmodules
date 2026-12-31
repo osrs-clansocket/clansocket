@@ -1,6 +1,18 @@
 [submodule "clansocket.relay"]
 	path = clansocket.relay
-	url = https://github.com/osrs-clansocket/clansocket.relay
+	url = https://github.com/osrs-clansocket/clansocket.relay.git
+[submodule "clansocket.watchdog"]
+	path = clansocket.watchdog
+	url = https://github.com/osrs-clansocket/clansocket.watchdog.git
+[submodule "clansocket.deploy"]
+	path = clansocket.deploy
+	url = https://github.com/osrs-clansocket/clansocket.deploy.git
+[submodule "clansocket.brand"]
+	path = clansocket.brand
+	url = https://github.com/osrs-clansocket/clansocket.brand.git
 [submodule "clansocket-plugin"]
 	path = clansocket-plugin
-	url = https://github.com/osrs-clansocket/clansocket-plugin
+	url = https://github.com/osrs-clansocket/clansocket-plugin.git
+[submodule "clansocket-plugin.wiki"]
+	path = clansocket-plugin.wiki
+	url = https://github.com/osrs-clansocket/clansocket-plugin.wiki.git

@@ -9,14 +9,17 @@ git clone --recurse-submodules https://github.com/osrs-clansocket/clansocket
 | Folder | Holds |
 |---|---|
 | `clansocket.relay` | the server and the website |
+| `clansocket.watchdog` | the program that records the relay's uptime |
+| `clansocket.deploy` | the templates for a server |
+| `clansocket.brand` | the logo, the badge and the icon |
 | `clansocket-plugin` | the RuneLite plugin |
+| `clansocket-plugin.wiki` | the guide for players, clans and sites |
 
-Each folder is a repository of its own, and its README names the tools and the commands that build it.
+Each folder is a repository of its own. GitHub shows it as a link, and the command above fills it with its files. The README inside names the tools and the commands that build it.
 
-## Update
+A clone made without `--recurse-submodules` has empty folders. This command fills them.
 
 ```sh
-git pull --recurse-submodules
 git submodule update --init --recursive
 ```
 
