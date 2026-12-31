@@ -1,0 +1,6 @@
+[submodule "clansocket.relay"]
+	path = clansocket.relay
+	url = https://github.com/osrs-clansocket/clansocket.relay
+[submodule "clansocket-plugin"]
+	path = clansocket-plugin
+	url = https://github.com/osrs-clansocket/clansocket-plugin
